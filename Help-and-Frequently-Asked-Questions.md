@@ -14,8 +14,12 @@
 - [[Misc|#misc]]
     - [[Can I run mavis locally?|#can-run-mavis-locally]]
     
+<a name="common-install-issues"/>
 
 # Common Install Issues
+
+<a name="outdated-versions-of-setuptools-andor-pip"/>
+
 ## Outdated Versions of setuptools and/or pip
 Setuptools and pip have changed a lot so older versions often have trouble installing all the required packages. If you see an error like any of the below
 
@@ -36,12 +40,16 @@ or to exact version numbers
 ```
 pip install pip==9.0.0 setuptools=36.0.0
 ```
+<a name="could-not-find-library"/>
 
 ## Could not find Library
 
 This indicates you are missing a shared library dependency on your system that a package requires. You will need to install the required library using your system package manager (i.e. apt-get) before continuing with the install
 
+<a name="extending-mavis"/>
 # Extending MAVIS
+
+<a name="how-can-i-use-an-unsupported-tool"/>
 
 ## How can I use an unsupported tool?
 
@@ -53,6 +61,8 @@ Don’t worry, this is the case for a lot of tools. MAVIS accepts unknowns for t
 
 See [Writing A Custom Conversion Script](http://http://mavis.bcgsc.ca/docs/latest/tools_supported.html#custom-conversion) for more details
 
+<a name="how-to-build-reference-annotations-input-file"/>
+
 ## How to build the reference annotations input file?
 
 Instructions on generating annotations from ensembl can be found on the [reference annotations page](http://http://mavis.bcgsc.ca/docs/latest/reference.html#generate-reference-annotations). It is also possible to use other sources/databases for the annotations but is left up to the user to convert them to the expected format. See an [example here](http://http://mavis.bcgsc.ca/docs/latest/reference.html#reference-files-annotations).
@@ -60,12 +70,17 @@ Instructions on generating annotations from ensembl can be found on the [referen
 
 ***
 
+<a name="interpreting-the-output"/>
 
 # Interpreting the Output
+
+<a name="how-can-i-track-my-sv-calls"/>
 
 ## How can I track my SV calls?
 
 There are a lot of steps to the MAVIS pipeline and calls may be collapsed or expanded throughout the process. To ensure you can trace your original calls through to the final output, MAVIS uses UUID identifiers assigned at the clustering stage which are mapped to your original calls through the assignment mapping file which is output during clustering.
+
+<a name="why-does-my-event-have-0-spanning-reads"/>
 
 ## Why Does My Event Have 0 Spanning Reads?
 
@@ -73,15 +88,21 @@ When looking at the evidence columns of the MAVIS output files it is important t
 
 If the break1_split_reads column is 0 and the call method is not by split reads it does not mean there is low evidence.
 
+<a name="i-see-split-reads-in-igv-why-does-mavis-call-0-split-reads"/>
+
 ## I See Split Reads in IGV, Why Does MAVIS Call 0 Split Reads?
 
 If the event was called by contig for example, the breakpoint positions will be based on the alignment of the contig. Only split reads which exactly match this breakpoint will be given as evidence by split reads.
 
 If the event is not an exact breakpoint call, only flanking evidence will be given
 
+<a name="why-is-the-breakpoint-called-by-mavis-different-from-what-i-see-in-igv"/>
+
 ## Why is the Breakpoint Called by MAVIS Different From What I See in IGV?
 
 MAVIS normalizes the read alignments before calling events. This is especially important in repeat regions. Aligners like bwa mem align deletions to the start of a repeat span, whereas MAVIS follows the hgvs standard and aligns deletions to the end of a repeat span.
+
+<a name="does-the-aligner-affect-the-results"/>
 
 ## Does the aligner affect the results?
 
@@ -90,8 +111,11 @@ Although MAVIS does attempt to standardize alignments there will still be some d
 
 ***
 
+<a name="misc"/>
 
 # Misc
+
+<a name="can-i-run-mavis-locally"/>
 
 ## Can I run mavis locally?
 
