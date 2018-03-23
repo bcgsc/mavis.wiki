@@ -1,18 +1,18 @@
 # Table of Contents
-- [[Common Install Issues|#common-install-issues]]
-    - [[Outdated Versions of setuptools and/or pip|#outdated-versions-of-setuptools-andor-pip]]
-    - [[Could not find Library|#could-not-find-library]]
-- [[Extending MAVIS|#extending-mavis]]
-    - [[How can I use an unsupported tool?|#how-can-i-use-an-unsupported-tool]]
-    - [[How to build the reference annotations input file?|#how-to-build-the-reference-annotations-input-file]]
-- [[Interpreting the Output|#interpreting-the-output]]
-    - [[How can I track my SV calls|#how-can-i-track-my-sv-calls]]
-    - [[Why Does My Event Have 0 Spanning Reads?|#why-does-my-event-have-0-spanning-reads]]
-    - [[I See Split Reads in IGV, Why Does MAVIS Call 0 Split Reads?|#i-see-split-reads-in-igv-why-does-mavis-call-0-split-reads]]
-    - [[Why is the Breakpoint Called by MAVIS Different From What I See in IGV?|#why-is-the-breakpoint-called-by-mavis-different-from-what-i-see-in-igv]]
-    - [[Does the aligner affect the results?|#does-the-aligner-affect-the-results]]
-- [[Misc|#misc]]
-    - [[Can I run mavis locally?|#can-run-mavis-locally]]
+- [Common Install Issues](#common-install-issues)
+    - [Outdated Versions of setuptools and/or pip](#outdated-versions-of-setuptools-andor-pip)
+    - [Could not find Library](#could-not-find-library)
+- [Extending MAVIS](#extending-mavis)
+    - [How can I use an unsupported tool?](#how-can-i-use-an-unsupported-tool)
+    - [How to build the reference annotations input file?](#how-to-build-the-reference-annotations-input-file)
+- [Interpreting the Output](#interpreting-the-output)
+    - [How can I track my SV calls](#how-can-i-track-my-sv-calls)
+    - [Why Does My Event Have 0 Spanning Reads?](#why-does-my-event-have-0-spanning-reads)
+    - [I See Split Reads in IGV, Why Does MAVIS Call 0 Split Reads?](#i-see-split-reads-in-igv-why-does-mavis-call-0-split-reads)
+    - [Why is the Breakpoint Called by MAVIS Different From What I See in IGV?](#why-is-the-breakpoint-called-by-mavis-different-from-what-i-see-in-igv)
+    - [Does the aligner affect the results?](#does-the-aligner-affect-the-results)
+- [Misc](#misc)
+    - [Can I run mavis locally?](#can-run-mavis-locally)
     
 <a name="common-install-issues"/>
 
