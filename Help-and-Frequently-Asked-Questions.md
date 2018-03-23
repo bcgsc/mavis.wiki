@@ -59,13 +59,13 @@ MAVIS supports a lot of SV Callers natively meaning that it can read their outpu
 
 Don’t worry, this is the case for a lot of tools. MAVIS accepts unknowns for this reason for some of the required columns. These unknown or not-specified values are then expanded to all possible combinations during the clustering step. For this reason it is sometimes helpful to use the tracking_id column to track your calls through the MAVIS pipeline.
 
-See [Writing A Custom Conversion Script](http://http://mavis.bcgsc.ca/docs/latest/tools_supported.html#custom-conversion) for more details
+See [Writing A Custom Conversion Script](http://mavis.bcgsc.ca/docs/latest/tools_supported.html#custom-conversion) for more details
 
 <a name="how-to-build-reference-annotations-input-file"/>
 
 ## How to build the reference annotations input file?
 
-Instructions on generating annotations from ensembl can be found on the [reference annotations page](http://http://mavis.bcgsc.ca/docs/latest/reference.html#generate-reference-annotations). It is also possible to use other sources/databases for the annotations but is left up to the user to convert them to the expected format. See an [example here](http://http://mavis.bcgsc.ca/docs/latest/reference.html#reference-files-annotations).
+Instructions on generating annotations from ensembl can be found on the [reference annotations page](http://mavis.bcgsc.ca/docs/latest/reference.html#generate-reference-annotations). It is also possible to use other sources/databases for the annotations but is left up to the user to convert them to the expected format. See an [example here](http://mavis.bcgsc.ca/docs/latest/reference.html#reference-files-annotations).
 
 
 ***
