@@ -139,4 +139,4 @@ bash ./lib/validate/.../submit.sh; \
     bash ./summary/submit.sh
 ```
 
-As MAVIS splits clusters into multiple jobs by default there may be many scripts to bash. If want to avoid this (an your machine has sufficient memory) then set `MAVIS_MAX_FILES=1` to restrict the number of jobs/cluster files to 1.
+As MAVIS splits clusters into multiple jobs by default there may be many scripts to bash. If want to avoid this (and your machine has sufficient memory) then set `MAVIS_MAX_FILES=1` to restrict the number of jobs/cluster files to 1.
