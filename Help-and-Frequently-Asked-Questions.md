@@ -2,6 +2,7 @@
 - [Common Install Issues](#common-install-issues)
     - [Outdated Versions of setuptools and/or pip](#outdated-versions-of-setuptools-andor-pip)
     - [Could not find Library](#could-not-find-library)
+    - [Issues with Buildout and virtual environments](#issues-with-buildout-and-virtual-environments)
 - [Extending MAVIS](#extending-mavis)
     - [How can I use an unsupported tool?](#how-can-i-use-an-unsupported-tool)
     - [How to build the reference annotations input file?](#how-to-build-the-reference-annotations-input-file)
@@ -46,7 +47,20 @@ pip install pip==9.0.0 setuptools=36.0.0
 
 This indicates you are missing a shared library dependency on your system that a package requires. You will need to install the required library using your system package manager (i.e. apt-get) before continuing with the install
 
+<a name="issues-with-buildout-and-virtual-environments"/>
+
+## Issues with Buildout and virtual environments
+
+Buildout can have issues if you have already installed mavis in the python virtual environment. If you see an error like the following:
+
+```
+TypeError: can't pickle zipimport.zipimporter objects
+```
+
+You will need to use a clean virtualenv and run the buildout before installing the mavis using pip.
+
 <a name="extending-mavis"/>
+
 # Extending MAVIS
 
 <a name="how-can-i-use-an-unsupported-tool"/>
