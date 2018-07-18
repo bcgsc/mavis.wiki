@@ -61,6 +61,8 @@ You will need to use a clean virtualenv and run the buildout before installing t
 
 <a name="extending-mavis"/>
 
+***
+
 # Extending MAVIS
 
 <a name="how-can-i-use-an-unsupported-tool"/>
